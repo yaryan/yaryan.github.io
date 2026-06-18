@@ -1,39 +1,46 @@
-# Yashaswi Aryan Portfolio Website
+# Yashaswi Aryan — Portfolio
 
-A fast, stylish one-page portfolio for Data Analyst, Data Scientist, BI Analyst, and Applied AI / Research Assistant roles.
+Single-page portfolio targeting Data Science, Data Analytics, BI Analyst, and Applied AI / Research roles.
+
+## Design
+
+Dark editorial layout with a mustard accent (`#FFD23F`). Fraunces for display headlines, Inter for body, JetBrains Mono for every metric. The hero leads with a **Selected Results ledger** that puts the three strongest project metrics above the fold (Boston 15.2% MAPE, WOLF 0.86% MAPE, CNN-LSTM 94%). Each project card includes a small inline SVG visualization of its own result.
 
 ## Files
 
-- `index.html` — site content and structure
-- `styles.css` — visual design and responsive styling
-- `script.js` — mobile menu and scroll animation
+- `index.html` — content and structure
+- `styles.css` — design system, layout, animations
+- `script.js` — hero word stagger, scroll reveals, project filter, mobile nav
 
 ## Before publishing
 
-1. Replace `YOUR-LINKEDIN-HERE` with your actual LinkedIn profile URL.
-2. Add your resume PDF to the same folder and name it:
-   `Yashaswi_Aryan_Resume.pdf`
-3. Replace each `#` project link with your GitHub, notebook, dashboard, or case-study link.
-4. Optional: update project descriptions after your notebooks are cleaned.
+1. **Add the resume PDF**: drop `Yashaswi_Aryan_Resume.pdf` into the same folder.
+2. **Fill in LinkedIn**: replace `YOUR-LINKEDIN-HERE` in `index.html` (one occurrence in the contact section).
+3. **Verify project links**: the Boston demo and GitHub URLs are wired up; the WOLF, Video Anomaly, and ScholarLens cards use `#` placeholders. Replace with real GitHub, Hugging Face, or write-up URLs.
+4. **Confirm contact handles**:
+   - email: `aryan.y@northeastern.edu`
+   - github: `github.com/yaryan`
+   - hugging face: `huggingface.co/aryanya99`
+   - update any in the contact section if different.
+5. **DOI / Springer link**: add the real publication URL on the Research card if you have it.
 
-## Fast publishing options
+## Publishing
 
-### Option 1: GitHub Pages
+### GitHub Pages
+1. Create a repo named `yashaswi9903.github.io`.
+2. Upload `index.html`, `styles.css`, `script.js`, and the resume PDF.
+3. Settings → Pages → deploy from `main` branch, root folder.
+4. Site appears at `https://yashaswi9903.github.io`.
 
-1. Create a GitHub repo named `yashaswi9903.github.io`.
-2. Upload `index.html`, `styles.css`, `script.js`, and your resume PDF.
-3. Go to repo `Settings` → `Pages`.
-4. Under source/build settings, deploy from the `main` branch and root folder.
-5. Your site should appear at `https://yashaswi9903.github.io`.
+### Netlify drag-and-drop
+Drag the folder into the Netlify deploy area.
 
-### Option 2: Netlify drag-and-drop
+### Vercel
+Push to GitHub, import the repo, deploy with default static-site settings.
 
-1. Go to Netlify.
-2. Drag this entire folder into the deploy area.
-3. Rename the generated site URL if needed.
+## Notes
 
-### Option 3: Vercel
-
-1. Push this folder to GitHub.
-2. Import the GitHub repo in Vercel.
-3. Deploy with default static-site settings.
+- Project filter pills let recruiters narrow to one domain (CV, Tabular ML, LLMs, NLP/IR, Audio).
+- Inline SVG mini-charts in each project card show the result visually (bar comparison, line overlay, heatmap, cluster scatter) without external dependencies.
+- Respects `prefers-reduced-motion`; all animations have fallbacks.
+- Keyboard navigable with a skip link and visible focus rings.

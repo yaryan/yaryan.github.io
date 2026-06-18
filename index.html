@@ -3,367 +3,852 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yashaswi Aryan | Data Science Portfolio</title>
-  <meta name="description" content="Portfolio of Yashaswi Aryan — Data Science Master's student at Northeastern University, ex-Accenture analyst, building ML, analytics, BI, and computer vision projects." />
+  <title>Yashaswi Aryan — Data Scientist</title>
+  <meta name="description" content="Data scientist working across computer vision, LLMs, and time-series forecasting. Graduate student at Northeastern Khoury. Four years at Accenture on Fortune 500 accounts." />
+  <meta name="theme-color" content="#0B0C0F" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a class="logo" href="#home">YA<span>.</span></a>
-    <nav class="nav">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
+  <!-- ===== TOP RAIL ===== -->
+  <header class="rail">
+    <a href="#top" class="brand" aria-label="Yashaswi Aryan, home">
+      <span class="brand-mark">YA</span>
+      <span class="brand-name">Yashaswi Aryan</span>
+      <span class="brand-role">/ Data Scientist</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#track">Track record</a>
+      <a href="#stack">Stack</a>
+      <a href="#research">Research</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="mailto:yashaswi9903@gmail.com">Let’s connect</a>
-    <button class="menu-btn" aria-label="Open navigation">☰</button>
+
+    <a href="Yashaswi_Aryan_Resume.pdf" class="rail-cta">
+      <span>Resume</span>
+      <span class="rail-cta-icon" aria-hidden="true">↗</span>
+    </a>
+
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
-  <main>
-    <section id="home" class="hero section">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Data Science · Analytics · AI Systems</p>
-        <h1>Hi, I’m <span>Yashaswi Aryan</span> — I build data products that turn messy signals into clear decisions.</h1>
-        <p class="hero-subtitle">
-          M.S. Data Science student at Northeastern University, Research Assistant at LAB:SYNC, and ex-Accenture analyst with 3.5 years of experience across analytics, automation, AI projects, and client-facing delivery.
-        </p>
+  <main id="main">
 
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">View featured work</a>
-          <a class="btn secondary" href="Yashaswi_Aryan_Resume.pdf" target="_blank" rel="noreferrer">Download resume</a>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <div class="status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available Fall 2026</span>
+          <span class="status-sep" aria-hidden="true">·</span>
+          <span>Boston / Open to relocation</span>
         </div>
 
-        <div class="hero-tags">
-          <span>Python</span>
-          <span>SQL</span>
-          <span>Machine Learning</span>
-          <span>Computer Vision</span>
-          <span>BI Dashboards</span>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Build</span> <span class="word">models.</span></span>
+          <span class="line"><span class="word">Beat</span> <span class="word">baselines.</span></span>
+          <span class="line accent"><span class="word">Ship</span> <span class="word">the</span> <span class="word">work.</span></span>
+        </h1>
+
+        <p class="hero-sub">
+          Computer vision. LLMs. Time-series forecasting. Graduate student at Northeastern Khoury College. Four years at Accenture on Fortune 500 accounts including Pfizer.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#work" class="btn primary">
+            <span>See selected work</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="Yashaswi_Aryan_Resume.pdf" class="btn ghost">
+            <span>Download resume</span>
+            <span class="btn-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Now</span>
+            <span class="meta-value">MS Data Science, Northeastern</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Recent</span>
+            <span class="meta-value">RA, LAB:SYNC</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Prior</span>
+            <span class="meta-value">Accenture, 4 yrs</span>
+          </div>
         </div>
       </div>
 
-      <aside class="hero-card reveal">
-        <div class="terminal-top">
-          <span></span><span></span><span></span>
-        </div>
-        <div class="terminal-body">
-          <p><span class="muted">$ current_focus</span></p>
-          <p>movement data · computer vision · practical ML systems</p>
-          <p><span class="muted">$ strongest_edge</span></p>
-          <p>business context + engineering execution</p>
-          <p><span class="muted">$ target_roles</span></p>
-          <p>data analyst · data scientist · BI analyst · AI research</p>
+      <!-- ====== SIGNATURE: SELECTED RESULTS LEDGER ====== -->
+      <aside class="ledger" aria-label="Selected results">
+        <div class="ledger-rule" aria-hidden="true"></div>
+
+        <header class="ledger-head">
+          <span class="ledger-title">Selected results</span>
+          <span class="ledger-range">2024 — 2026</span>
+        </header>
+
+        <article class="ledger-row" data-index="01">
+          <div class="ledger-mark">01</div>
+          <div class="ledger-stat">
+            <span class="big-num">15.2<span class="num-unit">%</span></span>
+            <span class="num-label">MAPE · R² 0.834</span>
+          </div>
+          <div class="ledger-meta">
+            <div class="ledger-project">Boston property valuation</div>
+            <div class="ledger-cmp">
+              <span class="cmp-arrow" aria-hidden="true">↓</span>
+              outperforms city assessor (18.1% / R² 0.672)
+            </div>
+          </div>
+          <div class="ledger-year">2026</div>
+        </article>
+
+        <article class="ledger-row" data-index="02">
+          <div class="ledger-mark">02</div>
+          <div class="ledger-stat">
+            <span class="big-num">0.86<span class="num-unit">%</span></span>
+            <span class="num-label">MAPE · $1.49 MAE</span>
+          </div>
+          <div class="ledger-meta">
+            <div class="ledger-project">WOLF financial forecast</div>
+            <div class="ledger-cmp">TinyLlama 1.1B + LoRA r=8 · 2,625 held-out cases</div>
+          </div>
+          <div class="ledger-year">2026</div>
+        </article>
+
+        <article class="ledger-row" data-index="03">
+          <div class="ledger-mark">03</div>
+          <div class="ledger-stat">
+            <span class="big-num">94<span class="num-unit">%</span></span>
+            <span class="num-label">accuracy · 16-class</span>
+          </div>
+          <div class="ledger-meta">
+            <div class="ledger-project">Speech emotion recognition</div>
+            <div class="ledger-cmp">
+              <span class="cmp-arrow" aria-hidden="true">↑</span>
+              CNN-LSTM vs. LSTM 72% · Springer LNEE
+            </div>
+          </div>
+          <div class="ledger-year">2024</div>
+        </article>
+
+        <div class="ledger-foot">
+          <span>↓ scroll for the full case studies</span>
         </div>
       </aside>
     </section>
 
-    <section class="metrics section reveal" aria-label="Portfolio highlights">
-      <div>
-        <strong>Current</strong>
-        <span>Research Assistant at LAB:SYNC, Northeastern</span>
-      </div>
-      <div>
-        <strong>3.5+</strong>
-        <span>years at Accenture</span>
-      </div>
-      <div>
-        <strong>14 pt</strong>
-        <span>CSAT improvement led in release delivery</span>
-      </div>
-      <div>
-        <strong>69%</strong>
-        <span>speech emotion recognition accuracy</span>
-      </div>
-    </section>
-
-    <section id="about" class="section two-col">
-      <div class="section-heading reveal">
-        <p class="eyebrow">About</p>
-        <h2>Analyst mindset, developer execution, research curiosity.</h2>
-      </div>
-      <div class="about-text reveal">
-        <p>
-          I’m focused on using data science to solve operational, research, and product problems — from movement-signal analysis and computer vision to anomaly detection, customer segmentation, BI reporting, and automation workflows.
+    <!-- ===== SELECTED WORK ===== -->
+    <section class="section" id="work">
+      <header class="section-head reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-bar" aria-hidden="true"></span>
+          Selected work
+        </div>
+        <h2 class="section-title">Projects that shipped, with metrics attached.</h2>
+        <p class="section-lead">
+          Every project below names its baseline and reports its delta. Code, deployments, and write-ups linked where they exist.
         </p>
-        <p>
-          My background combines research assistance, consulting delivery, stakeholder communication, Salesforce engineering, and applied ML projects, which helps me bridge ambiguous problem statements with technical implementation.
+
+        <div class="filter" role="tablist" aria-label="Filter projects by domain">
+          <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All <span class="count">5</span></button>
+          <button class="filter-pill" data-filter="cv" role="tab" aria-selected="false">Computer vision <span class="count">1</span></button>
+          <button class="filter-pill" data-filter="ml" role="tab" aria-selected="false">Tabular ML <span class="count">1</span></button>
+          <button class="filter-pill" data-filter="llm" role="tab" aria-selected="false">LLMs <span class="count">1</span></button>
+          <button class="filter-pill" data-filter="nlp" role="tab" aria-selected="false">NLP / IR <span class="count">1</span></button>
+          <button class="filter-pill" data-filter="audio" role="tab" aria-selected="false">Audio <span class="count">1</span></button>
+        </div>
+      </header>
+
+      <div class="work-grid">
+
+        <!-- ===== Boston (Featured) ===== -->
+        <article class="card featured reveal" data-domain="ml">
+          <div class="card-rule" aria-hidden="true"></div>
+          <div class="card-head">
+            <div class="card-tags">
+              <span class="tag tag-domain">Tabular ML</span>
+              <span class="tag">Anomaly detection</span>
+              <span class="tag tag-live">● Live</span>
+            </div>
+            <span class="card-date">April 2026</span>
+          </div>
+
+          <h3 class="card-title">Boston Property Valuation &amp; Anomaly Detection</h3>
+
+          <p class="card-sub">
+            LightGBM gradient-boosted model on 60K+ MassGIS assessor records with a SHAP-driven anomaly layer. Time-aware train/test split. Deployed as a Streamlit app on Hugging Face Spaces.
+          </p>
+
+          <!-- Result block -->
+          <div class="result-grid">
+            <div class="result-cell">
+              <div class="result-label">This model</div>
+              <div class="result-value">
+                <span>15.2%</span>
+                <span class="result-unit">MAPE</span>
+              </div>
+              <div class="result-extra">R² 0.834</div>
+            </div>
+            <div class="result-vs" aria-hidden="true">vs</div>
+            <div class="result-cell baseline">
+              <div class="result-label">City assessor baseline</div>
+              <div class="result-value">
+                <span>18.1%</span>
+                <span class="result-unit">MAPE</span>
+              </div>
+              <div class="result-extra">R² 0.672</div>
+            </div>
+          </div>
+
+          <!-- Inline mini viz: bar comparison -->
+          <svg class="card-viz" viewBox="0 0 360 70" aria-label="Bar chart: this model 15.2 percent versus baseline 18.1 percent">
+            <text x="0" y="14" class="viz-label">THIS MODEL</text>
+            <text x="360" y="14" class="viz-label" text-anchor="end">15.2%</text>
+            <rect x="0" y="20" width="304" height="10" rx="2" class="viz-bar-signal"/>
+            <text x="0" y="50" class="viz-label-muted">CITY ASSESSOR</text>
+            <text x="360" y="50" class="viz-label-muted" text-anchor="end">18.1%</text>
+            <rect x="0" y="56" width="360" height="10" rx="2" class="viz-bar-muted"/>
+          </svg>
+
+          <ul class="bullets">
+            <li>SHAP-based anomaly layer flags <strong>6.17%</strong> genuine outliers and <strong>0.53%</strong> data artifacts in the assessor's own records.</li>
+            <li>Time-aware split prevents leakage and exposes drift between assessment cycles.</li>
+            <li>Full SHAP explanation panel surfaces feature attributions per property.</li>
+          </ul>
+
+          <div class="card-stack">
+            <span>LightGBM</span>
+            <span>SHAP</span>
+            <span>Streamlit</span>
+            <span>Hugging Face Spaces</span>
+            <span>Python</span>
+            <span>pandas</span>
+          </div>
+
+          <div class="card-links">
+            <a href="https://huggingface.co/spaces/aryanya99/boston-housing-anomaly" target="_blank" rel="noopener">
+              <span>Live demo</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com/yaryan/boston-housing-anomaly" target="_blank" rel="noopener">
+              <span>GitHub</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== WOLF ===== -->
+        <article class="card reveal" data-domain="llm">
+          <div class="card-rule" aria-hidden="true"></div>
+          <div class="card-head">
+            <div class="card-tags">
+              <span class="tag tag-domain">LLMs</span>
+              <span class="tag">Fine-tuning</span>
+            </div>
+            <span class="card-date">March 2026</span>
+          </div>
+
+          <h3 class="card-title">WOLF — TinyLlama for Stock Forecasting</h3>
+
+          <p class="card-sub">
+            Fine-tuned TinyLlama-1.1B with LoRA rank-8 adapters on FNSPID financial news + price data. Trained on H100 with GCP BigQuery as the upstream feature store.
+          </p>
+
+          <div class="result-grid single">
+            <div class="result-cell">
+              <div class="result-label">Held-out performance</div>
+              <div class="result-value">
+                <span>0.86%</span>
+                <span class="result-unit">MAPE</span>
+              </div>
+              <div class="result-extra">$1.49 MAE on 2,625 cases</div>
+            </div>
+          </div>
+
+          <!-- Inline mini viz: prediction vs actual line -->
+          <svg class="card-viz" viewBox="0 0 360 70" aria-label="Line chart: predicted versus actual closely overlapping">
+            <polyline points="0,40 30,36 60,44 90,30 120,38 150,32 180,46 210,38 240,34 270,40 300,36 330,42 360,38"
+              fill="none" class="viz-line-muted" stroke-width="1.5"/>
+            <polyline points="0,42 30,37 60,43 90,32 120,36 150,33 180,45 210,40 240,33 270,41 300,37 330,41 360,39"
+              fill="none" class="viz-line-signal" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <text x="0" y="14" class="viz-label">ACTUAL ━ PREDICTED ╌</text>
+          </svg>
+
+          <ul class="bullets">
+            <li>17,492 training examples curated from FNSPID news + price corpus.</li>
+            <li>LoRA r=8 keeps trainable params under 5M while preserving base model capability.</li>
+            <li>Co-authored with Rudra Pratap Singh and Rishabh Singh.</li>
+          </ul>
+
+          <div class="card-stack">
+            <span>TinyLlama-1.1B</span>
+            <span>LoRA</span>
+            <span>PyTorch</span>
+            <span>H100</span>
+            <span>BigQuery</span>
+            <span>HuggingFace</span>
+          </div>
+
+          <div class="card-links">
+            <a href="#" target="_blank" rel="noopener">
+              <span>Paper</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener">
+              <span>GitHub</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== Video Anomaly ===== -->
+        <article class="card reveal" data-domain="cv">
+          <div class="card-rule" aria-hidden="true"></div>
+          <div class="card-head">
+            <div class="card-tags">
+              <span class="tag tag-domain">Computer vision</span>
+              <span class="tag">Sequence model</span>
+            </div>
+            <span class="card-date">June 2026</span>
+          </div>
+
+          <h3 class="card-title">Video Anomaly Detection — ConvLSTM</h3>
+
+          <p class="card-sub">
+            Future-frame prediction model for CCTV surveillance trained on UCSD Ped2. Five-frame 64×64 grayscale stacks feed a ConvLSTM; reconstruction error drives anomaly scoring.
+          </p>
+
+          <div class="result-grid single">
+            <div class="result-cell">
+              <div class="result-label">Validation</div>
+              <div class="result-value">
+                <span>0.0106</span>
+                <span class="result-unit">MAE</span>
+              </div>
+              <div class="result-extra">95th percentile threshold</div>
+            </div>
+          </div>
+
+          <!-- Inline mini viz: heatmap with hot spot -->
+          <svg class="card-viz" viewBox="0 0 360 70" aria-label="Heatmap grid showing one anomaly cell highlighted">
+            <g class="viz-grid">
+              <rect x="0" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="26" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="52" y="0" width="24" height="22" class="hm hm-2"/>
+              <rect x="78" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="104" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="130" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="156" y="0" width="24" height="22" class="hm hm-2"/>
+              <rect x="182" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="208" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="234" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="260" y="0" width="24" height="22" class="hm hm-2"/>
+              <rect x="286" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="312" y="0" width="24" height="22" class="hm hm-1"/>
+              <rect x="338" y="0" width="22" height="22" class="hm hm-1"/>
+              <rect x="0" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="26" y="24" width="24" height="22" class="hm hm-2"/>
+              <rect x="52" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="78" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="104" y="24" width="24" height="22" class="hm hm-2"/>
+              <rect x="130" y="24" width="24" height="22" class="hm hm-3"/>
+              <rect x="156" y="24" width="24" height="22" class="hm hm-hot"/>
+              <rect x="182" y="24" width="24" height="22" class="hm hm-3"/>
+              <rect x="208" y="24" width="24" height="22" class="hm hm-2"/>
+              <rect x="234" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="260" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="286" y="24" width="24" height="22" class="hm hm-2"/>
+              <rect x="312" y="24" width="24" height="22" class="hm hm-1"/>
+              <rect x="338" y="24" width="22" height="22" class="hm hm-1"/>
+              <rect x="0" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="26" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="52" y="48" width="24" height="22" class="hm hm-2"/>
+              <rect x="78" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="104" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="130" y="48" width="24" height="22" class="hm hm-2"/>
+              <rect x="156" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="182" y="48" width="24" height="22" class="hm hm-2"/>
+              <rect x="208" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="234" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="260" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="286" y="48" width="24" height="22" class="hm hm-1"/>
+              <rect x="312" y="48" width="24" height="22" class="hm hm-2"/>
+              <rect x="338" y="48" width="22" height="22" class="hm hm-1"/>
+            </g>
+          </svg>
+
+          <ul class="bullets">
+            <li>Reconstruction MAE + rolling smoothing yields stable per-clip anomaly scores.</li>
+            <li>Outputs include per-frame error heatmaps and annotated playback video.</li>
+            <li>Fills the CV gap for medical imaging and video-AI roles.</li>
+          </ul>
+
+          <div class="card-stack">
+            <span>ConvLSTM</span>
+            <span>PyTorch</span>
+            <span>OpenCV</span>
+            <span>NumPy</span>
+            <span>UCSD Ped2</span>
+          </div>
+
+          <div class="card-links">
+            <a href="#" target="_blank" rel="noopener">
+              <span>GitHub</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener">
+              <span>Demo video</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== ScholarLens ===== -->
+        <article class="card reveal" data-domain="nlp">
+          <div class="card-rule" aria-hidden="true"></div>
+          <div class="card-head">
+            <div class="card-tags">
+              <span class="tag tag-domain">NLP / IR</span>
+              <span class="tag">RAG</span>
+            </div>
+            <span class="card-date">December 2025</span>
+          </div>
+
+          <h3 class="card-title">ScholarLens — Literature Retrieval &amp; Analysis</h3>
+
+          <p class="card-sub">
+            Ingestion pipeline against arXiv and PubMed APIs feeding a PostgreSQL warehouse. Adds TF-IDF, NER, K-Means clustering, LDA topic modeling, and a RAG layer over OpenAI and Gemini.
+          </p>
+
+          <div class="result-grid single">
+            <div class="result-cell">
+              <div class="result-label">Outputs</div>
+              <div class="result-value">
+                <span>8</span>
+                <span class="result-unit">SQL reports</span>
+              </div>
+              <div class="result-extra">+ Plotly dashboards</div>
+            </div>
+          </div>
+
+          <!-- Inline mini viz: cluster scatter -->
+          <svg class="card-viz" viewBox="0 0 360 70" aria-label="Scatter plot showing three clusters of documents">
+            <g class="viz-cluster c1">
+              <circle cx="60" cy="22" r="4"/><circle cx="50" cy="34" r="3"/><circle cx="72" cy="30" r="3"/>
+              <circle cx="46" cy="44" r="3"/><circle cx="66" cy="18" r="3"/><circle cx="58" cy="48" r="3"/>
+            </g>
+            <g class="viz-cluster c2">
+              <circle cx="170" cy="42" r="4"/><circle cx="158" cy="52" r="3"/><circle cx="184" cy="38" r="3"/>
+              <circle cx="190" cy="50" r="3"/><circle cx="164" cy="34" r="3"/><circle cx="178" cy="56" r="3"/>
+            </g>
+            <g class="viz-cluster c3">
+              <circle cx="280" cy="20" r="4"/><circle cx="296" cy="30" r="3"/><circle cx="270" cy="36" r="3"/>
+              <circle cx="304" cy="22" r="3"/><circle cx="288" cy="42" r="3"/><circle cx="278" cy="46" r="3"/>
+            </g>
+          </svg>
+
+          <ul class="bullets">
+            <li>NER + clustering surfaces author networks and emerging-topic momentum.</li>
+            <li>RAG layer answers free-form questions grounded in retrieved abstracts.</li>
+            <li>Eight pre-built SQL reports cover citations, co-authorship, and trend velocity.</li>
+          </ul>
+
+          <div class="card-stack">
+            <span>PostgreSQL</span>
+            <span>OpenAI API</span>
+            <span>Gemini</span>
+            <span>Scikit-learn</span>
+            <span>Plotly</span>
+            <span>Python</span>
+          </div>
+
+          <div class="card-links">
+            <a href="#" target="_blank" rel="noopener">
+              <span>GitHub</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== Speech Emotion (Published) ===== -->
+        <article class="card reveal" data-domain="audio">
+          <div class="card-rule" aria-hidden="true"></div>
+          <div class="card-head">
+            <div class="card-tags">
+              <span class="tag tag-domain">Audio / DL</span>
+              <span class="tag tag-published">★ Published</span>
+            </div>
+            <span class="card-date">Springer LNEE, 2024</span>
+          </div>
+
+          <h3 class="card-title">CNN-LSTM for Speech Emotion Recognition</h3>
+
+          <p class="card-sub">
+            Stacked CNN-LSTM architecture for 16-class emotional speech classification on RAVDESS. Convolutional front-end extracts spectro-temporal features; LSTM head models sequence dependencies.
+          </p>
+
+          <div class="result-grid">
+            <div class="result-cell">
+              <div class="result-label">CNN-LSTM</div>
+              <div class="result-value">
+                <span>94%</span>
+                <span class="result-unit">accuracy</span>
+              </div>
+              <div class="result-extra">16-class RAVDESS</div>
+            </div>
+            <div class="result-vs" aria-hidden="true">vs</div>
+            <div class="result-cell baseline">
+              <div class="result-label">LSTM baseline</div>
+              <div class="result-value">
+                <span>72%</span>
+                <span class="result-unit">accuracy</span>
+              </div>
+              <div class="result-extra">same dataset</div>
+            </div>
+          </div>
+
+          <!-- Inline mini viz: vertical bar comparison -->
+          <svg class="card-viz" viewBox="0 0 360 80" aria-label="Bar comparison: 94 percent versus 72 percent">
+            <rect x="100" y="6" width="50" height="60" rx="2" class="viz-bar-signal"/>
+            <rect x="210" y="20" width="50" height="46" rx="2" class="viz-bar-muted"/>
+            <text x="125" y="22" class="viz-label-strong" text-anchor="middle">94%</text>
+            <text x="235" y="36" class="viz-label-strong" text-anchor="middle">72%</text>
+            <text x="125" y="78" class="viz-tick" text-anchor="middle">OURS</text>
+            <text x="235" y="78" class="viz-tick" text-anchor="middle">LSTM</text>
+          </svg>
+
+          <ul class="bullets">
+            <li>22-point accuracy gain over the LSTM-only baseline on identical data.</li>
+            <li>Published in Springer Lecture Notes in Electrical Engineering as co-author.</li>
+            <li>Architecture pattern reused later in the LAB:SYNC behavior-recognition work.</li>
+          </ul>
+
+          <div class="card-stack">
+            <span>TensorFlow</span>
+            <span>Keras</span>
+            <span>librosa</span>
+            <span>RAVDESS</span>
+            <span>Python</span>
+          </div>
+
+          <div class="card-links">
+            <a href="#research" rel="noopener">
+              <span>Citation</span><span class="link-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== TRACK RECORD ===== -->
+    <section class="section" id="track">
+      <header class="section-head reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-bar" aria-hidden="true"></span>
+          Track record
+        </div>
+        <h2 class="section-title">Where I've worked, what I shipped.</h2>
+        <p class="section-lead">
+          Four years at Accenture across Fortune 500 accounts. Current research role applying CV and sensor models to clinical movement data.
         </p>
-      </div>
+      </header>
+
+      <ol class="timeline">
+
+        <li class="t-item reveal">
+          <div class="t-rail" aria-hidden="true">
+            <span class="t-dot"></span>
+          </div>
+          <div class="t-period">
+            <span class="t-year">2026</span>
+            <span class="t-tag">Current</span>
+          </div>
+          <div class="t-body">
+            <h3 class="t-role">Volunteer Research Assistant</h3>
+            <div class="t-org">LAB:SYNC · Northeastern University</div>
+            <p class="t-context">
+              Research under Dr. McCullough (NIH-funded Parkinson's and dance) and Dr. Amraee (multi-object tracking, pose estimation, action recognition).
+            </p>
+            <ul class="t-bullets">
+              <li>Implementing wearable accelerometry algorithms (ActiGraph counts, MIMS-units) on test movement data.</li>
+              <li>Video-based behavior analysis: pose estimation, multi-object tracking, action recognition pipelines.</li>
+              <li>Building data extraction and preprocessing infrastructure for downstream clinical models.</li>
+              <li>CITI Program RCR certification in progress.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="t-item reveal">
+          <div class="t-rail" aria-hidden="true">
+            <span class="t-dot"></span>
+          </div>
+          <div class="t-period">
+            <span class="t-year">2025</span>
+            <span class="t-year-sub">—2027</span>
+          </div>
+          <div class="t-body">
+            <h3 class="t-role">MS, Data Science</h3>
+            <div class="t-org">Khoury College of Computer Sciences · Northeastern University</div>
+            <p class="t-context">GPA 3.67. Coursework spans algorithms, large-scale ML, applied statistics, and reinforcement learning.</p>
+            <ul class="t-bullets">
+              <li>Selected coursework: ML, DL, Algorithms, Probabilistic Methods, Large-Scale Data Storage.</li>
+              <li>Course projects include Medicare fraud detection (LightGBM, isolation forest, GNN) and a Bosch manufacturing virtual-metrology system.</li>
+              <li>Co-author on three end-to-end ML projects shipped during the program (see Selected work).</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="t-item reveal">
+          <div class="t-rail" aria-hidden="true">
+            <span class="t-dot"></span>
+          </div>
+          <div class="t-period">
+            <span class="t-year">2023</span>
+            <span class="t-year-sub">—2025</span>
+          </div>
+          <div class="t-body">
+            <h3 class="t-role">Data Analyst</h3>
+            <div class="t-org">Accenture Solutions · Pfizer (Fortune 500) and adjacent accounts</div>
+            <p class="t-context">
+              Promoted from Associate. Lead role across analytics delivery, NLP-driven case routing, and CI/CD-backed dashboard ops.
+            </p>
+            <ul class="t-bullets">
+              <li>Configured Salesforce Service Cloud with NLP-based case classification, routing tickets to automated resolution paths.</li>
+              <li>Built SQL and Tableau dashboards consumed daily by Pfizer commercial-ops stakeholders.</li>
+              <li>Owned REST integrations, data migration workflows, and Azure DevOps CI/CD for analytics deliverables.</li>
+              <li>Mentored junior analysts, ran code reviews, and led walkthroughs for the delivery pod.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="t-item reveal">
+          <div class="t-rail" aria-hidden="true">
+            <span class="t-dot"></span>
+          </div>
+          <div class="t-period">
+            <span class="t-year">2021</span>
+            <span class="t-year-sub">—2023</span>
+          </div>
+          <div class="t-body">
+            <h3 class="t-role">Associate</h3>
+            <div class="t-org">Accenture Solutions</div>
+            <p class="t-context">
+              Entry into enterprise consulting. Built foundations in OOP, REST integration, and stakeholder-facing analytics.
+            </p>
+            <ul class="t-bullets">
+              <li>Delivered reporting modules in SQL and Python for Fortune 500 healthcare and life-sciences accounts.</li>
+              <li>Contributed to data migration and ETL build-outs across legacy and cloud targets.</li>
+              <li>Promoted to Analyst in January 2023.</li>
+            </ul>
+          </div>
+        </li>
+
+      </ol>
     </section>
 
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Featured Projects</p>
-        <h2>Selected work for data, analytics, and AI roles.</h2>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card featured reveal">
-          <div class="card-topline">
-            <span>Research Assistant</span>
-            <span>LAB:SYNC · Northeastern</span>
-          </div>
-          <h3>Movement Analysis & Human-Centered AI Research</h3>
-          <p>
-            Supporting LAB:SYNC research at Northeastern University, where the lab studies dance behavior, human movement, wellness, and related physiological signals using quantitative and qualitative methods.
-          </p>
-          <ul>
-            <li>Contribute to research workflows involving movement data, cameras, wearable sensors, and behavioral analysis.</li>
-            <li>Build technical depth in computer vision, pose estimation, multi-person tracking, and sensor-based movement analysis.</li>
-            <li>Bring a data science and engineering perspective to applied research problems involving human behavior and health.</li>
-          </ul>
-          <div class="stack">
-            <span>Research</span><span>Computer Vision</span><span>Wearables</span><span>Human Movement</span><span>Data Analysis</span>
-          </div>
-          <div class="project-links">
-            <a href="https://labsync.sites.northeastern.edu/" target="_blank" rel="noreferrer">Lab Website</a>
-            <a href="#contact">Discuss Research</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>Computer Vision</span>
-            <span>Research MVP</span>
-          </div>
-          <h3>CCTV Anomaly Detection</h3>
-          <p>
-            Built a next-frame prediction pipeline using a convolutional autoencoder on UCSD Ped2 frames. Used reconstruction error as an anomaly score to flag abnormal motion patterns.
-          </p>
-          <ul>
-            <li>Preprocessed surveillance video frames into frame sequences.</li>
-            <li>Trained Conv Autoencoder with validation MSE around 3.44e-04.</li>
-            <li>Designed interview-ready explanation of anomaly scoring and model tradeoffs.</li>
-          </ul>
-          <div class="stack">
-            <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Anomaly Detection</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/yaryan?tab=repositories" aria-label="Add GitHub link">GitHub</a>
-            <a href="#" aria-label="Add case study link">Case Study</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>Manufacturing</span>
-            <span>ML</span>
-          </div>
-          <h3>Manufacturing Anomaly Detection</h3>
-          <p>
-            Compared supervised and unsupervised anomaly detection approaches for imbalanced manufacturing-style data, focusing on minority-class detection beyond accuracy.
-          </p>
-          <ul>
-            <li>Random Forest achieved ROC-AUC near 0.795 but struggled with recall.</li>
-            <li>Isolation Forest improved anomaly capture but required threshold tuning.</li>
-          </ul>
-          <div class="stack">
-            <span>Scikit-learn</span><span>ROC-AUC</span><span>Imbalanced Data</span>
-          </div>
-          <div class="project-links">
-            <a href="#">GitHub</a>
-            <a href="#">Notebook</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>Analytics</span>
-            <span>Segmentation</span>
-          </div>
-          <h3>Customer Segmentation</h3>
-          <p>
-            Clustered mall customers using income and spending patterns to identify customer groups for targeted marketing and personalization strategies.
-          </p>
-          <ul>
-            <li>Built K-Means clustering workflow with elbow analysis.</li>
-            <li>Created cluster profiles for high-value, cautious, and budget-conscious segments.</li>
-          </ul>
-          <div class="stack">
-            <span>Python</span><span>K-Means</span><span>Pandas</span><span>Visualization</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/yaryan/Telco-Customer-Churn-Prediction">GitHub</a>
-            <a href="#">Dashboard</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>Deep Learning</span>
-            <span>Publication</span>
-          </div>
-          <h3>Speech Emotion Recognition</h3>
-          <p>
-            Led a team project using MFCC features with CNN-LSTM models to classify emotions from speech across RAVDESS and a Hindi speech corpus.
-          </p>
-          <ul>
-            <li>Achieved 69% accuracy in emotion classification.</li>
-            <li>Published work in a Springer conference proceeding.</li>
-          </ul>
-          <div class="stack">
-            <span>MFCC</span><span>CNN-LSTM</span><span>Audio ML</span><span>Research</span>
-          </div>
-          <div class="project-links">
-            <a href="https://link.springer.com/chapter/10.1007/978-981-33-4866-0_52">Paper</a>
-            <a href="#">GitHub</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>FinTech</span>
-            <span>NLP + RL</span>
-          </div>
-          <h3>The WOLF — Market Intelligence System</h3>
-          <p>
-            Proposed a stock-prediction system combining market prices, news sentiment, and reinforcement learning to support forecasting and backtesting.
-          </p>
-          <ul>
-            <li>Designed pipeline around S&P 500 price and news datasets.</li>
-            <li>Mapped sentiment signals into decision-oriented trading insights.</li>
-          </ul>
-          <div class="stack">
-            <span>NLP</span><span>Transformers</span><span>RL</span><span>Finance</span>
-          </div>
-          <div class="project-links">
-            <a href="#">Proposal</a>
-            <a href="https://github.com/yaryan/The-Wolf">GitHub</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline">
-            <span>Wearables</span>
-            <span>Data Pipeline</span>
-          </div>
-          <h3>ActiGraph Accelerometry Pipeline</h3>
-          <p>
-            Implemented a workflow to convert raw accelerometer X/Y/Z readings into epoch-level activity counts for movement analysis.
-          </p>
-          <ul>
-            <li>Handled Excel/CSV ingestion, column cleanup, and numerical preprocessing.</li>
-            <li>Integrated open-source accelerometry tooling for reproducible feature extraction.</li>
-          </ul>
-          <div class="stack">
-            <span>Python</span><span>Time Series</span><span>Data Cleaning</span>
-          </div>
-          <div class="project-links">
-            <a href="#">GitHub</a>
-            <a href="#">Notes</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section two-col">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Experience</p>
-        <h2>Built, automated, analyzed, and delivered with business teams.</h2>
-      </div>
-
-      <div class="timeline reveal">
-        <article class="timeline-item">
-          <div class="timeline-date">LAB:SYNC · Northeastern University · Current</div>
-          <h3>Research Assistant</h3>
-          <p>
-            Supporting research at the Laboratory for the Scientific Study of Dance, focused on movement behavior, health-related signals, and data-driven analysis of human activity.
-          </p>
-          <ul>
-            <li>Assist with research workflows involving video, wearable-sensor, and movement-related data.</li>
-            <li>Explore computer vision methods for human behavior analysis, including tracking, pose estimation, and action understanding.</li>
-            <li>Apply data cleaning, documentation, and reproducible analysis practices to support research execution.</li>
-            <li>Connect prior ML projects in anomaly detection and speech emotion recognition with human-centered AI research.</li>
-          </ul>
-        </article>
-
-
-        <article class="timeline-item">
-          <div class="timeline-date">Accenture · 3.5 years</div>
-          <h3>Development Analyst / Salesforce Developer</h3>
-          <p>
-            Delivered Salesforce solutions across banking, healthcare/pharma, and sustainability domains, working with onshore teams and business stakeholders.
-          </p>
-          <ul>
-            <li>Built Apex, LWC, Visualforce, Flows, SOQL/SOSL, Batch Apex, and Scheduler-based automations.</li>
-            <li>Led a maintenance release, coordinating ticket ownership, testing support, stakeholder updates, and delivery timelines.</li>
-            <li>Improved release delivery experience and contributed to a 14-point CSAT improvement.</li>
-            <li>Created dashboards, reports, and CRM analytics workflows to support operational visibility.</li>
-          </ul>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-date">Northeastern University</div>
-          <h3>M.S. Data Science</h3>
-          <p>
-            Building applied data science depth through machine learning, algorithms, analytics, computer vision, and project-based experimentation.
-          </p>
-          <ul>
-            <li>Focused on data analyst, data scientist, BI analyst, and AI research assistant roles.</li>
-            <li>Developing projects across anomaly detection, segmentation, forecasting, and human-centered AI.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skills</p>
-        <h2>Tools I use to move from raw data to decisions.</h2>
-      </div>
-
-      <div class="skills-grid reveal">
-        <div>
-          <h3>Data & ML</h3>
-          <p>Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Matplotlib, Seaborn, feature engineering, model evaluation</p>
+    <!-- ===== STACK ===== -->
+    <section class="section" id="stack">
+      <header class="section-head reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-bar" aria-hidden="true"></span>
+          Stack
         </div>
-        <div>
-          <h3>Analytics & BI</h3>
-          <p>Power BI, Tableau, Advanced Excel, reporting, dashboards, KPI design, segmentation, business analysis</p>
+        <h2 class="section-title">The tools I actually reach for.</h2>
+        <p class="section-lead">
+          Not an exhaustive list. These are the libraries, languages, and platforms behind shipped work, weighted toward what I use weekly.
+        </p>
+      </header>
+
+      <div class="stack-grid">
+        <div class="stack-cell reveal">
+          <div class="stack-label">Languages</div>
+          <ul class="stack-items">
+            <li><span>Python</span><em>daily</em></li>
+            <li><span>SQL</span><em>daily</em></li>
+            <li><span>R</span></li>
+            <li><span>Java</span></li>
+          </ul>
         </div>
-        <div>
-          <h3>Engineering</h3>
-          <p>Git/GitHub, Java, JavaScript, HTML/CSS, Azure pipelines, Salesforce Apex, LWC, automation workflows</p>
+
+        <div class="stack-cell reveal">
+          <div class="stack-label">ML &amp; deep learning</div>
+          <ul class="stack-items">
+            <li><span>PyTorch</span><em>daily</em></li>
+            <li><span>Scikit-learn</span><em>daily</em></li>
+            <li><span>LightGBM</span></li>
+            <li><span>TensorFlow / Keras</span></li>
+            <li><span>ConvLSTM, CNN-LSTM</span></li>
+            <li><span>LoRA · fine-tuning</span></li>
+            <li><span>SHAP</span></li>
+          </ul>
         </div>
-        <div>
-          <h3>Domains</h3>
-          <p>Human movement research, healthcare analytics, FinTech, manufacturing anomaly detection, customer analytics, sustainability systems</p>
+
+        <div class="stack-cell reveal">
+          <div class="stack-label">LLMs &amp; NLP</div>
+          <ul class="stack-items">
+            <li><span>HuggingFace Transformers</span></li>
+            <li><span>RAG · embeddings</span></li>
+            <li><span>OpenAI API</span></li>
+            <li><span>Gemini API</span></li>
+            <li><span>Prompt engineering</span></li>
+            <li><span>NER · TF-IDF · LDA</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-cell reveal">
+          <div class="stack-label">Data &amp; infra</div>
+          <ul class="stack-items">
+            <li><span>BigQuery</span></li>
+            <li><span>Databricks</span></li>
+            <li><span>Spark · PySpark</span></li>
+            <li><span>PostgreSQL · MongoDB</span></li>
+            <li><span>Hadoop</span></li>
+            <li><span>REST APIs</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-cell reveal">
+          <div class="stack-label">Cloud &amp; ops</div>
+          <ul class="stack-items">
+            <li><span>AWS</span></li>
+            <li><span>Google Cloud (H100, BigQuery)</span></li>
+            <li><span>Azure DevOps</span></li>
+            <li><span>Git</span></li>
+            <li><span>HuggingFace Spaces</span></li>
+            <li><span>Streamlit</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-cell reveal">
+          <div class="stack-label">Visualization &amp; BI</div>
+          <ul class="stack-items">
+            <li><span>Tableau</span></li>
+            <li><span>Power BI</span></li>
+            <li><span>Plotly</span></li>
+            <li><span>Matplotlib · Seaborn</span></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section resume-strip reveal">
-      <div>
-        <p class="eyebrow">Open to</p>
-        <h2>Summer 2026 internships and research opportunities in data, analytics, computer vision, and applied AI.</h2>
-      </div>
-      <a class="btn primary" href="mailto:yashaswi9903@gmail.com?subject=Portfolio%20Inquiry">Contact me</a>
+    <!-- ===== RESEARCH / PUBLICATION ===== -->
+    <section class="section" id="research">
+      <header class="section-head reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-bar" aria-hidden="true"></span>
+          Published research
+        </div>
+        <h2 class="section-title">Peer-reviewed work.</h2>
+      </header>
+
+      <article class="pub reveal">
+        <div class="pub-mark" aria-hidden="true">★</div>
+
+        <div class="pub-body">
+          <div class="pub-meta">
+            <span class="pub-venue">Springer LNEE</span>
+            <span class="pub-sep">·</span>
+            <span class="pub-year">2024</span>
+            <span class="pub-sep">·</span>
+            <span class="pub-type">Conference proceedings</span>
+          </div>
+
+          <h3 class="pub-title">
+            Comparative Study of CNN-LSTM and LSTM Architectures for Speech Emotion Recognition on RAVDESS
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Aryan, Y.</strong>, et al. (2024).
+            <em>Lecture Notes in Electrical Engineering</em>, Springer.
+          </p>
+
+          <div class="pub-summary">
+            <div class="pub-row">
+              <span class="pub-row-label">Contribution</span>
+              <span class="pub-row-value">CNN-LSTM stacked architecture outperforms LSTM baseline by 22 accuracy points on 16-class RAVDESS.</span>
+            </div>
+            <div class="pub-row">
+              <span class="pub-row-label">Result</span>
+              <span class="pub-row-value"><strong>94%</strong> accuracy (vs. 72% LSTM baseline)</span>
+            </div>
+            <div class="pub-row">
+              <span class="pub-row-label">Dataset</span>
+              <span class="pub-row-value">RAVDESS · 16-class emotional speech</span>
+            </div>
+          </div>
+
+          <div class="pub-links">
+            <a href="#" target="_blank" rel="noopener">
+              <span>DOI</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener">
+              <span>Springer</span><span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
     </section>
 
-    <section id="contact" class="section contact reveal">
-      <p class="eyebrow">Contact</p>
-      <h2>Let’s build something useful with data.</h2>
-      <p>
-        I’m actively looking for roles where I can combine analytics, engineering, and business context to solve real problems.
-      </p>
-      <div class="contact-links">
-        <a href="mailto:yashaswi9903@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/yashaswiaryan" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://github.com/yashaswi9903" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="Yashaswi_Aryan_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="contact-inner reveal">
+        <div class="contact-eyebrow">
+          <span class="eyebrow-bar" aria-hidden="true"></span>
+          Get in touch
+        </div>
+
+        <h2 class="contact-title">
+          Looking for a <em>data scientist</em> who ships with metrics attached?
+        </h2>
+
+        <p class="contact-lead">
+          Available for full-time DS, DA, BI Analyst, and Applied AI roles starting Fall 2026. Based in Boston, open to Bellevue, NYC, or remote. F-1 / CPT eligible.
+        </p>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:aryan.y@northeastern.edu">
+            <div class="contact-card-label">Email</div>
+            <div class="contact-card-value">aryan.y@northeastern.edu</div>
+            <span class="contact-card-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-card" href="https://www.linkedin.com/in/YOUR-LINKEDIN-HERE" target="_blank" rel="noopener">
+            <div class="contact-card-label">LinkedIn</div>
+            <div class="contact-card-value">/in/yashaswi-aryan</div>
+            <span class="contact-card-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-card" href="https://github.com/yaryan" target="_blank" rel="noopener">
+            <div class="contact-card-label">GitHub</div>
+            <div class="contact-card-value">github.com/yaryan</div>
+            <span class="contact-card-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-card" href="https://huggingface.co/aryanya99" target="_blank" rel="noopener">
+            <div class="contact-card-label">Hugging Face</div>
+            <div class="contact-card-value">@aryanya99</div>
+            <span class="contact-card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
+
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Yashaswi Aryan. Designed for clarity, impact, and fast publishing.</p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">YA — Yashaswi Aryan</span>
+      <span class="footer-loc">Boston, MA</span>
+      <span class="footer-year">© <span id="year">2026</span></span>
+    </div>
   </footer>
 
   <script src="script.js"></script>
